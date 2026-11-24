@@ -1,0 +1,1 @@
+WS_05 tehtäviä: responsive layout, kuva, media query ja navigaatio
