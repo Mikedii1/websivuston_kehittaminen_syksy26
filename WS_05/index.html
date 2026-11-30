@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <style>
         h1 {
@@ -72,35 +74,35 @@
 <body>
     <header>
         <h1>My Website</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+
+        <!-- Bootstrap navbar (WS6 Task 1) toimii samalla sivun päävalikkona -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Mikke Montonen</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+          </div>
         </nav>
     </header>
 
     <main>
-        <section id="welcome">
-            <h2>Welcome</h2>
-            <p>This is the home page.</p>
-
-            <div class="flex-container">
-                <div class="box">Box 1</div>
-                <div class="box">Box 2</div>
-                <div class="box">Box 3</div>
-            </div>
-        </section>
-
         <section id="intro">
-            <h2 style="color: blue;">Mikke Montonen</h2>
+            <h2>Mikke Montonen</h2>
             <p>
                 Hei! Olen Mikke, opiskelen Laurea-ammattikorkeakoulussa.
                 Minua kiinnostaa muuttuva mailma ja tietotekniikka.
             </p>
-            <img src="kuva.png" alt="Kuva minusta ruotsin laivalla" width="250" class="filter-image">
+            <!-- Sivun ainoa kuva: mustavalkoinen (WS3) ja skaalautuva (WS5) -->
+            <img src="kuva.png" alt="Kuva minusta ruotsin laivalla" width="250" class="filter-image responsive-image">
         </section>
 
         <section id="hobbies">
@@ -150,9 +152,18 @@
             </form>
         </section>
 
-        <section id="extras">
+        <section id="exercises">
+            <h2>Harjoitukset</h2>
+
+            <h3>Flexbox (WS4)</h3>
+            <div class="flex-container">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+            </div>
+
+            <h3>Painike, animaatio ja lainaus (WS3)</h3>
             <div class="content-box">
-                <h3>sample heading</h3>
                 <p>Pelaan videopelejä vapaa-ajalla ja nukun.</p>
             </div>
 
@@ -163,39 +174,54 @@
             <blockquote class="quote">
                 This is a sample quote.
             </blockquote>
-        </section>
 
-        <!-- WORKSHOP 5 alkaa tästä -->
-        <section id="responsive">
-            <h2>Responsive Design</h2>
-
-            <!-- Task 1 -->
+            <h3>Responsive Design (WS5)</h3>
             <div class="responsive-container">
                 <div class="column">Column 1</div>
                 <div class="column">Column 2</div>
             </div>
 
-            <!-- Task 2 -->
-            <img src="kuva.png" alt="Responsive Image" class="responsive-image">
-
-            <!-- Task 3 -->
             <div class="media-query-box">Resize the window to see the effect</div>
-
-            <!-- Task 4 -->
-            <nav class="responsive-nav">
-                <button class="menu-toggle">☰ Menu</button>
-                <ul class="nav-list">
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Contact</a></li>
-                </ul>
-            </nav>
         </section>
-        <!-- WORKSHOP 5 päättyy tähän -->
+
+        <section id="bootstrap">
+            <h2>Bootstrap (WS6)</h2>
+
+            <!-- Task 2: Grid -->
+            <div class="container">
+              <div class="row">
+                <div class="col-md-4 col-12">Bootstrap column 1</div>
+                <div class="col-md-4 col-12">Bootstrap column 2</div>
+                <div class="col-md-4 col-12">Bootstrap column 3</div>
+              </div>
+            </div>
+
+            <!-- Task 3: Buttons -->
+            <button class="btn btn-primary">Primary</button>
+            <button class="btn btn-secondary">Secondary</button>
+            <button class="btn btn-success">Success</button>
+
+            <!-- Task 4: Card -->
+            <div class="card" style="width: 18rem;">
+              <div class="card-body">
+                <h5 class="card-title">Card Title</h5>
+                <p class="card-text">This is a simple card example using Bootstrap.</p>
+                <a href="#" class="btn btn-primary">Learn More</a>
+              </div>
+            </div>
+
+            <!-- Task 5: Alert -->
+            <div class="alert alert-warning" role="alert">
+              This is a warning alert—check it out!
+            </div>
+        </section>
     </main>
 
     <footer>
         <p>Copyright 2025</p>
     </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
