@@ -1,5 +1,4 @@
-/* Värit:
-   tumma #1a1633, sininen #2b50ff, keltainen #ffd23f, tausta #f2f5fb */
+/
 
 /* Yleiset asetukset */
 body {
@@ -113,7 +112,7 @@ h2 {
     transform: rotate(-2deg);
 }
 
-/* Linkkilaatat */
+/* Linkit */
 .tiles {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -325,7 +324,7 @@ input[type="submit"]:hover {
     }
 }
 
-/* Ei liikettä niille, jotka ovat pyytäneet sitä */
+
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none !important;
